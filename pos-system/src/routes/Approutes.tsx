@@ -10,10 +10,14 @@ import AdminReports from '../users/administrator/Reports'
 // Inventory Staff Pages
 import StaffDashboard from '../users/inventoryStaff/Dashboard'
 import StaffPOS from '../users/inventoryStaff/POS'
+import StaffInventory from '../users/inventoryStaff/Inventory'
+import StaffPriceRequests from '../users/inventoryStaff/PriceRequests'
 
 // Technician Pages
 import TechnicianDashboard from '../users/technician/Dashboard'
 import TechnicianDefectiveItems from '../users/technician/DefectiveItems'
+import TechnicianRepairStatus from '../users/technician/RepairStatus'
+import TechnicianRepairHistory from '../users/technician/RepairHistory'
 
 import AdminInventory from '../users/administrator/Inventory'
 import AdminPriceApprovals from '../users/administrator/PriceApprovals'
@@ -60,6 +64,16 @@ function AppRoutes() {
         element={<StaffPOS />}
       />
 
+      <Route
+        path="/staff/inventory"
+        element={<StaffInventory />}
+      />
+
+      <Route
+        path="/staff/price-requests"
+        element={<StaffPriceRequests />}
+      />
+
       {/* Technician */}
       <Route
         path="/technician/dashboard"
@@ -69,6 +83,16 @@ function AppRoutes() {
       <Route
         path="/technician/defective-items"
         element={<TechnicianDefectiveItems />}
+      />
+
+      <Route
+        path="/technician/repair-status"
+        element={<TechnicianRepairStatus />}
+      />
+
+      <Route
+        path="/technician/repair-history"
+        element={<TechnicianRepairHistory />}
       />
 
     </Routes>

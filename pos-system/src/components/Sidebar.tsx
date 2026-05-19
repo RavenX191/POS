@@ -71,6 +71,7 @@ const navigate = useNavigate()
         {role === 'inventoryStaff' && (
           <>
 
+            {/* Dashboard */}
             <Link
               to="/staff/dashboard"
               className="p-3 rounded-lg hover:bg-gray-800 transition"
@@ -78,11 +79,28 @@ const navigate = useNavigate()
               Dashboard
             </Link>
 
+            {/* Inventory */}
+            <Link
+              to="/staff/inventory"
+              className="p-3 rounded-lg hover:bg-gray-800 transition"
+            >
+              Inventory
+            </Link>
+
+            {/* POS */}
             <Link
               to="/staff/pos"
               className="p-3 rounded-lg hover:bg-gray-800 transition"
             >
               POS
+            </Link>
+
+            {/* Price Requests */}
+            <Link
+              to="/staff/price-requests"
+              className="p-3 rounded-lg hover:bg-gray-800 transition"
+            >
+              Price Requests
             </Link>
 
           </>
@@ -92,6 +110,7 @@ const navigate = useNavigate()
         {role === 'technician' && (
           <>
 
+            {/* Dashboard */}
             <Link
               to="/technician/dashboard"
               className="p-3 rounded-lg hover:bg-gray-800 transition"
@@ -99,11 +118,28 @@ const navigate = useNavigate()
               Dashboard
             </Link>
 
+            {/* Defective Items */}
             <Link
               to="/technician/defective-items"
               className="p-3 rounded-lg hover:bg-gray-800 transition"
             >
               Defective Items
+            </Link>
+
+            {/* Repair Status */}
+            <Link
+              to="/technician/repair-status"
+              className="p-3 rounded-lg hover:bg-gray-800 transition"
+            >
+              Repair Status
+            </Link>
+
+            {/* Repair History */}
+            <Link
+              to="/technician/repair-history"
+              className="p-3 rounded-lg hover:bg-gray-800 transition"
+            >
+              Repair History
             </Link>
 
           </>
@@ -114,20 +150,20 @@ const navigate = useNavigate()
       {/* Logout */}
       <div className="mt-auto p-4 border-t border-gray-700">
 
-        <button
-  onClick={() => {
+                <button
+          onClick={() => {
 
-    // Remove fake session
-    localStorage.removeItem('role')
+            // Remove fake session
+            localStorage.removeItem('role')
 
-    // Redirect to login page
-    navigate('/')
+            // Redirect to login page
+            navigate('/')
 
-  }}
-  className="w-full bg-red-600 hover:bg-red-700 transition p-3 rounded-lg"
->
-  Logout
-</button>
+          }}
+          className="w-full bg-red-600 hover:bg-red-700 transition p-3 rounded-lg"
+        >
+          Logout
+        </button>
 
       </div>
 
